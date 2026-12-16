@@ -10,5 +10,25 @@ Practica de Big Data Aplicado.
 ## Objetivo
 Desplegar y configurar un entorno de trabajo con HDFS y YARN mediante Docker.
 
-##Fecha de entrega
+## Fecha de entrega
 Fecha de entrega: 16/12/2026
+## Arrancar y parar el laboratorio
+
+Para iniciar el clúster HDFS y YARN:
+
+```bash
+docker compose up -d
+```
+
+Para comprobar el estado de los contenedores:
+
+```bash
+docker compose ps
+```
+
+Para detener el clúster:
+
+```bash
+docker compose down
+```
+
