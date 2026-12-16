@@ -9,3 +9,6 @@ Practica de Big Data Aplicado.
 
 ## Objetivo
 Desplegar y configurar un entorno de trabajo con HDFS y YARN mediante Docker.
+
+##Fecha de entrega
+Fecha de entrega: 16/12/2026
